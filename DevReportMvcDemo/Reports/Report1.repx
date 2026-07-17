@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XtraReportsLayoutSerializer SerializerVersion="24.2.3.0" Ref="0"
+  ControlType="DevExpress.XtraReports.UI.XtraReport, DevExpress.XtraReports.v24.2, Version=24.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a"
+  Name="StmPshhReport"
+  DataSetName="ThongSoKT"
+  DataMember="STM_PSHH"
+  DataSourceSchema="&lt;?xml version=&quot;1.0&quot;?&gt;&#xD;&#xA;&lt;xs:schema id=&quot;ThongSoKT&quot; targetNamespace=&quot;http://tempuri.org/ThongSoKT.xsd&quot; xmlns:mstns=&quot;http://tempuri.org/ThongSoKT.xsd&quot; xmlns=&quot;http://tempuri.org/ThongSoKT.xsd&quot; xmlns:xs=&quot;http://www.w3.org/2001/XMLSchema&quot; xmlns:msdata=&quot;urn:schemas-microsoft-com:xml-msdata&quot; attributeFormDefault=&quot;qualified&quot; elementFormDefault=&quot;qualified&quot;&gt;&#xD;&#xA;  &lt;xs:element name=&quot;ThongSoKT&quot; msdata:IsDataSet=&quot;true&quot; msdata:UseCurrentLocale=&quot;true&quot;&gt;&#xD;&#xA;    &lt;xs:complexType&gt;&#xD;&#xA;      &lt;xs:choice minOccurs=&quot;0&quot; maxOccurs=&quot;unbounded&quot;&gt;&#xD;&#xA;        &lt;xs:element name=&quot;STM_PSHH&quot;&gt;&#xD;&#xA;          &lt;xs:complexType&gt;&#xD;&#xA;            &lt;xs:sequence&gt;&#xD;&#xA;              &lt;xs:element name=&quot;ID_PS&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xD;&#xA;              &lt;xs:element name=&quot;SO_HD&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xD;&#xA;              &lt;xs:element name=&quot;SO_PHIEU&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xD;&#xA;              &lt;xs:element name=&quot;MA_DT&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xD;&#xA;              &lt;xs:element name=&quot;NGAY_CT&quot; type=&quot;xs:dateTime&quot; minOccurs=&quot;0&quot; /&gt;&#xD;&#xA;              &lt;xs:element name=&quot;MA_LOAI_CT&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xD;&#xA;              &lt;xs:element name=&quot;DIEN_GIAI&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xD;&#xA;              &lt;xs:element name=&quot;TIEN&quot; type=&quot;xs:decimal&quot; minOccurs=&quot;0&quot; /&gt;&#xD;&#xA;              &lt;xs:element name=&quot;TIEN_NT&quot; type=&quot;xs:decimal&quot; minOccurs=&quot;0&quot; /&gt;&#xD;&#xA;              &lt;xs:element name=&quot;TIEN_VAT&quot; type=&quot;xs:decimal&quot; minOccurs=&quot;0&quot; /&gt;&#xD;&#xA;            &lt;/xs:sequence&gt;&#xD;&#xA;          &lt;/xs:complexType&gt;&#xD;&#xA;        &lt;/xs:element&gt;&#xD;&#xA;      &lt;/xs:choice&gt;&#xD;&#xA;    &lt;/xs:complexType&gt;&#xD;&#xA;  &lt;/xs:element&gt;&#xD;&#xA;&lt;/xs:schema&gt;"
+  PageWidth="1169" PageHeight="827" Landscape="true" Version="24.2" Font="Arial, 9pt">
+  <Bands>
+    <!-- TOP MARGIN -->
+    <Item1 Ref="1" ControlType="TopMarginBand" Name="TopMargin" HeightF="30" />
+
+    <!-- REPORT HEADER -->
+    <Item2 Ref="2" ControlType="ReportHeaderBand" Name="ReportHeader" HeightF="60">
+      <Controls>
+        <Item1 Ref="3" ControlType="XRLabel" Name="lblTitle"
+          Text="SỔ THEO DÕI PHÁT SINH HÀ HÀNG"
+          SizeF="1109,36" LocationFloat="0,10"
+          Font="Arial, 14pt, style=Bold"
+          TextAlignment="MiddleCenter"
+          ForeColor="31,73,125" />
+        <Item2 Ref="4" ControlType="XRLabel" Name="lblSubTitle"
+          SizeF="1109,18" LocationFloat="0,48"
+          Font="Arial, 9pt, style=Italic"
+          TextAlignment="MiddleCenter"
+          ForeColor="89,89,89">
+          <ExpressionBindings>
+            <Item1 Ref="5" EventName="BeforePrint" PropertyName="Text"
+              Expression="'Ngày in: ' + Now().ToString('dd/MM/yyyy HH:mm')" />
+          </ExpressionBindings>
+        </Item2>
+      </Controls>
+    </Item2>
+
+    <!-- PAGE HEADER (cột tiêu đề - lặp mỗi trang) -->
+    <Item3 Ref="6" ControlType="PageHeaderBand" Name="PageHeader" HeightF="25">
+      <Controls>
+        <Item1 Ref="7" ControlType="XRTable" Name="tblHeader" SizeF="1109,25" LocationFloat="0,0">
+          <Rows>
+            <Item1 Ref="8" ControlType="XRTableRow" Name="rowHeader" Weight="1">
+              <Cells>
+                <Item1 Ref="9" ControlType="XRTableCell" Name="hID_PS"    Weight="1.5" Text="Mã phát sinh"  Font="Arial, 8.25pt, style=Bold" BackColor="31,73,125" ForeColor="White" TextAlignment="MiddleCenter" Borders="All" BorderColor="White" />
+                <Item2 Ref="10" ControlType="XRTableCell" Name="hNGAY_CT"  Weight="1"   Text="Ngày CT"       Font="Arial, 8.25pt, style=Bold" BackColor="31,73,125" ForeColor="White" TextAlignment="MiddleCenter" Borders="All" BorderColor="White" />
+                <Item3 Ref="11" ControlType="XRTableCell" Name="hSO_HD"    Weight="1"   Text="Số hóa đơn"   Font="Arial, 8.25pt, style=Bold" BackColor="31,73,125" ForeColor="White" TextAlignment="MiddleCenter" Borders="All" BorderColor="White" />
+                <Item4 Ref="12" ControlType="XRTableCell" Name="hSO_PHIEU" Weight="1"   Text="Số phiếu"     Font="Arial, 8.25pt, style=Bold" BackColor="31,73,125" ForeColor="White" TextAlignment="MiddleCenter" Borders="All" BorderColor="White" />
+                <Item5 Ref="13" ControlType="XRTableCell" Name="hMA_DT"    Weight="0.8" Text="Mã ĐT"        Font="Arial, 8.25pt, style=Bold" BackColor="31,73,125" ForeColor="White" TextAlignment="MiddleCenter" Borders="All" BorderColor="White" />
+                <Item6 Ref="14" ControlType="XRTableCell" Name="hMA_LOAI_CT" Weight="0.8" Text="Loại CT"    Font="Arial, 8.25pt, style=Bold" BackColor="31,73,125" ForeColor="White" TextAlignment="MiddleCenter" Borders="All" BorderColor="White" />
+                <Item7 Ref="15" ControlType="XRTableCell" Name="hDIEN_GIAI" Weight="2.5" Text="Diễn giải"   Font="Arial, 8.25pt, style=Bold" BackColor="31,73,125" ForeColor="White" TextAlignment="MiddleCenter" Borders="All" BorderColor="White" />
+                <Item8 Ref="16" ControlType="XRTableCell" Name="hTIEN"     Weight="1"   Text="Tiền"         Font="Arial, 8.25pt, style=Bold" BackColor="31,73,125" ForeColor="White" TextAlignment="MiddleCenter" Borders="All" BorderColor="White" />
+                <Item9 Ref="17" ControlType="XRTableCell" Name="hTIEN_NT"  Weight="1"   Text="Tiền NT"      Font="Arial, 8.25pt, style=Bold" BackColor="31,73,125" ForeColor="White" TextAlignment="MiddleCenter" Borders="All" BorderColor="White" />
+                <Item10 Ref="18" ControlType="XRTableCell" Name="hTIEN_VAT" Weight="1"  Text="Tiền VAT"     Font="Arial, 8.25pt, style=Bold" BackColor="31,73,125" ForeColor="White" TextAlignment="MiddleCenter" Borders="All" BorderColor="White" />
+              </Cells>
+            </Item1>
+          </Rows>
+        </Item1>
+      </Controls>
+    </Item3>
+
+    <!-- DETAIL BAND (1 dòng dữ liệu) -->
+    <Item4 Ref="19" ControlType="DetailBand" Name="Detail" HeightF="20">
+      <Controls>
+        <Item1 Ref="20" ControlType="XRTable" Name="tblDetail" SizeF="1109,20" LocationFloat="0,0">
+          <Rows>
+            <Item1 Ref="21" ControlType="XRTableRow" Name="rowDetail" Weight="1">
+              <Cells>
+                <!-- ID_PS -->
+                <Item1 Ref="22" ControlType="XRTableCell" Name="dID_PS" Weight="1.5" Multiline="true" Font="Arial, 8pt" Borders="Bottom,Left,Right" BorderColor="189,189,189">
+                  <ExpressionBindings>
+                    <Item1 Ref="23" EventName="BeforePrint" PropertyName="Text" Expression="[ID_PS]" />
+                  </ExpressionBindings>
+                </Item1>
+                <!-- NGAY_CT -->
+                <Item2 Ref="24" ControlType="XRTableCell" Name="dNGAY_CT" Weight="1" TextAlignment="MiddleCenter" Font="Arial, 8pt" Borders="Bottom,Left,Right" BorderColor="189,189,189">
+                  <ExpressionBindings>
+                    <Item1 Ref="25" EventName="BeforePrint" PropertyName="Text" Expression="[NGAY_CT] != null ? [NGAY_CT].ToString('dd/MM/yyyy') : ''" />
+                  </ExpressionBindings>
+                </Item2>
+                <!-- SO_HD -->
+                <Item3 Ref="26" ControlType="XRTableCell" Name="dSO_HD" Weight="1" Font="Arial, 8pt" Borders="Bottom,Left,Right" BorderColor="189,189,189">
+                  <ExpressionBindings>
+                    <Item1 Ref="27" EventName="BeforePrint" PropertyName="Text" Expression="[SO_HD]" />
+                  </ExpressionBindings>
+                </Item3>
+                <!-- SO_PHIEU -->
+                <Item4 Ref="28" ControlType="XRTableCell" Name="dSO_PHIEU" Weight="1" Font="Arial, 8pt" Borders="Bottom,Left,Right" BorderColor="189,189,189">
+                  <ExpressionBindings>
+                    <Item1 Ref="29" EventName="BeforePrint" PropertyName="Text" Expression="[SO_PHIEU]" />
+                  </ExpressionBindings>
+                </Item4>
+                <!-- MA_DT -->
+                <Item5 Ref="30" ControlType="XRTableCell" Name="dMA_DT" Weight="0.8" TextAlignment="MiddleCenter" Font="Arial, 8pt" Borders="Bottom,Left,Right" BorderColor="189,189,189">
+                  <ExpressionBindings>
+                    <Item1 Ref="31" EventName="BeforePrint" PropertyName="Text" Expression="[MA_DT]" />
+                  </ExpressionBindings>
+                </Item5>
+                <!-- MA_LOAI_CT -->
+                <Item6 Ref="32" ControlType="XRTableCell" Name="dMA_LOAI_CT" Weight="0.8" TextAlignment="MiddleCenter" Font="Arial, 8pt" Borders="Bottom,Left,Right" BorderColor="189,189,189">
+                  <ExpressionBindings>
+                    <Item1 Ref="33" EventName="BeforePrint" PropertyName="Text" Expression="[MA_LOAI_CT]" />
+                  </ExpressionBindings>
+                </Item6>
+                <!-- DIEN_GIAI -->
+                <Item7 Ref="34" ControlType="XRTableCell" Name="dDIEN_GIAI" Weight="2.5" Multiline="true" Font="Arial, 8pt" Borders="Bottom,Left,Right" BorderColor="189,189,189">
+                  <ExpressionBindings>
+                    <Item1 Ref="35" EventName="BeforePrint" PropertyName="Text" Expression="[DIEN_GIAI]" />
+                  </ExpressionBindings>
+                </Item7>
+                <!-- TIEN -->
+                <Item8 Ref="36" ControlType="XRTableCell" Name="dTIEN" Weight="1" TextAlignment="MiddleRight" Font="Arial, 8pt" Borders="Bottom,Left,Right" BorderColor="189,189,189">
+                  <ExpressionBindings>
+                    <Item1 Ref="37" EventName="BeforePrint" PropertyName="Text" Expression="[TIEN] != null ? [TIEN].ToString('N0') : '0'" />
+                  </ExpressionBindings>
+                </Item8>
+                <!-- TIEN_NT -->
+                <Item9 Ref="38" ControlType="XRTableCell" Name="dTIEN_NT" Weight="1" TextAlignment="MiddleRight" Font="Arial, 8pt" Borders="Bottom,Left,Right" BorderColor="189,189,189">
+                  <ExpressionBindings>
+                    <Item1 Ref="39" EventName="BeforePrint" PropertyName="Text" Expression="[TIEN_NT] != null ? [TIEN_NT].ToString('N0') : '0'" />
+                  </ExpressionBindings>
+                </Item9>
+                <!-- TIEN_VAT -->
+                <Item10 Ref="40" ControlType="XRTableCell" Name="dTIEN_VAT" Weight="1" TextAlignment="MiddleRight" Font="Arial, 8pt" Borders="Bottom,Left,Right" BorderColor="189,189,189">
+                  <ExpressionBindings>
+                    <Item1 Ref="41" EventName="BeforePrint" PropertyName="Text" Expression="[TIEN_VAT] != null ? [TIEN_VAT].ToString('N0') : '0'" />
+                  </ExpressionBindings>
+                </Item10>
+              </Cells>
+            </Item1>
+          </Rows>
+        </Item1>
+      </Controls>
+    </Item4>
+
+    <!-- REPORT FOOTER (tổng cộng) -->
+    <Item5 Ref="42" ControlType="ReportFooterBand" Name="ReportFooter" HeightF="25">
+      <Controls>
+        <Item1 Ref="43" ControlType="XRTable" Name="tblFooter" SizeF="1109,25" LocationFloat="0,0">
+          <Rows>
+            <Item1 Ref="44" ControlType="XRTableRow" Name="rowFooter" Weight="1">
+              <Cells>
+                <Item1 Ref="45" ControlType="XRTableCell" Name="fLabel" Weight="8.1" Text="TỔNG CỘNG" Font="Arial, 8.25pt, style=Bold" TextAlignment="MiddleRight" BackColor="217,225,242" Borders="All" BorderColor="White" />
+                <!-- Sum TIEN -->
+                <Item2 Ref="46" ControlType="XRTableCell" Name="fTIEN" Weight="1" TextAlignment="MiddleRight" Font="Arial, 8.25pt, style=Bold" BackColor="217,225,242" Borders="All" BorderColor="White">
+                  <ExpressionBindings>
+                    <Item1 Ref="47" EventName="BeforePrint" PropertyName="Text" Expression="sumSum([TIEN]).ToString('N0')" />
+                  </ExpressionBindings>
+                </Item2>
+                <!-- Sum TIEN_NT -->
+                <Item3 Ref="48" ControlType="XRTableCell" Name="fTIEN_NT" Weight="1" TextAlignment="MiddleRight" Font="Arial, 8.25pt, style=Bold" BackColor="217,225,242" Borders="All" BorderColor="White">
+                  <ExpressionBindings>
+                    <Item1 Ref="49" EventName="BeforePrint" PropertyName="Text" Expression="sumSum([TIEN_NT]).ToString('N0')" />
+                  </ExpressionBindings>
+                </Item3>
+                <!-- Sum TIEN_VAT -->
+                <Item4 Ref="50" ControlType="XRTableCell" Name="fTIEN_VAT" Weight="1" TextAlignment="MiddleRight" Font="Arial, 8.25pt, style=Bold" BackColor="217,225,242" Borders="All" BorderColor="White">
+                  <ExpressionBindings>
+                    <Item1 Ref="51" EventName="BeforePrint" PropertyName="Text" Expression="sumSum([TIEN_VAT]).ToString('N0')" />
+                  </ExpressionBindings>
+                </Item4>
+              </Cells>
+            </Item1>
+          </Rows>
+        </Item1>
+      </Controls>
+    </Item5>
+
+    <!-- PAGE FOOTER (số trang) -->
+    <Item6 Ref="52" ControlType="PageFooterBand" Name="PageFooter" HeightF="20">
+      <Controls>
+        <Item1 Ref="53" ControlType="XRLabel" Name="lblPage"
+          SizeF="1109,20" LocationFloat="0,0"
+          Font="Arial, 7.5pt, style=Italic"
+          ForeColor="128,128,128"
+          TextAlignment="MiddleRight">
+          <ExpressionBindings>
+            <Item1 Ref="54" EventName="BeforePrint" PropertyName="Text"
+              Expression="'Trang ' + [PageNumber].ToString() + ' / ' + [PageCount].ToString()" />
+          </ExpressionBindings>
+        </Item1>
+      </Controls>
+    </Item6>
+
+    <!-- BOTTOM MARGIN -->
+    <Item7 Ref="55" ControlType="BottomMarginBand" Name="BottomMargin" HeightF="30" />
+  </Bands>
+</XtraReportsLayoutSerializer>

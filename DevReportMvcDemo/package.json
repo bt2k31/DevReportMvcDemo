@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "name": "dev-report-mvc-demo",
+  "private": true,
+  "dependencies": {
+    "bootstrap": "^4.3.1",
+    "devextreme-dist": "25.2-stable",
+    "@devexpress/analytics-core": "25.2-stable",
+    "devexpress-reporting": "25.2-stable"
+  }
+}

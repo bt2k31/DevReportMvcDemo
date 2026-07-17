@@ -1,0 +1,191 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\SourceCodeTest\\DevReportMvcDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D11197E9-C8EB-40D3-B726-97BEBADB4420}|DevReportMvcDemo\\DevReportMvcDemo.csproj|f:\\sourcecodetest\\devreportmvcdemo\\devreportmvcdemo\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D11197E9-C8EB-40D3-B726-97BEBADB4420}|DevReportMvcDemo\\DevReportMvcDemo.csproj|solutionrelative:devreportmvcdemo\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D11197E9-C8EB-40D3-B726-97BEBADB4420}|DevReportMvcDemo\\DevReportMvcDemo.csproj|f:\\sourcecodetest\\devreportmvcdemo\\devreportmvcdemo\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D11197E9-C8EB-40D3-B726-97BEBADB4420}|DevReportMvcDemo\\DevReportMvcDemo.csproj|solutionrelative:devreportmvcdemo\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D11197E9-C8EB-40D3-B726-97BEBADB4420}|DevReportMvcDemo\\DevReportMvcDemo.csproj|f:\\sourcecodetest\\devreportmvcdemo\\devreportmvcdemo\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D11197E9-C8EB-40D3-B726-97BEBADB4420}|DevReportMvcDemo\\DevReportMvcDemo.csproj|solutionrelative:devreportmvcdemo\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D11197E9-C8EB-40D3-B726-97BEBADB4420}|DevReportMvcDemo\\DevReportMvcDemo.csproj|f:\\sourcecodetest\\devreportmvcdemo\\devreportmvcdemo\\libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D11197E9-C8EB-40D3-B726-97BEBADB4420}|DevReportMvcDemo\\DevReportMvcDemo.csproj|solutionrelative:devreportmvcdemo\\libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D11197E9-C8EB-40D3-B726-97BEBADB4420}|DevReportMvcDemo\\DevReportMvcDemo.csproj|f:\\sourcecodetest\\devreportmvcdemo\\devreportmvcdemo\\bundleconfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D11197E9-C8EB-40D3-B726-97BEBADB4420}|DevReportMvcDemo\\DevReportMvcDemo.csproj|solutionrelative:devreportmvcdemo\\bundleconfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D11197E9-C8EB-40D3-B726-97BEBADB4420}|DevReportMvcDemo\\DevReportMvcDemo.csproj|f:\\sourcecodetest\\devreportmvcdemo\\devreportmvcdemo\\controllers\\customwebdocumentviewercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D11197E9-C8EB-40D3-B726-97BEBADB4420}|DevReportMvcDemo\\DevReportMvcDemo.csproj|solutionrelative:devreportmvcdemo\\controllers\\customwebdocumentviewercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D11197E9-C8EB-40D3-B726-97BEBADB4420}|DevReportMvcDemo\\DevReportMvcDemo.csproj|f:\\sourcecodetest\\devreportmvcdemo\\devreportmvcdemo\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D11197E9-C8EB-40D3-B726-97BEBADB4420}|DevReportMvcDemo\\DevReportMvcDemo.csproj|solutionrelative:devreportmvcdemo\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D11197E9-C8EB-40D3-B726-97BEBADB4420}|DevReportMvcDemo\\DevReportMvcDemo.csproj|f:\\sourcecodetest\\devreportmvcdemo\\devreportmvcdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D11197E9-C8EB-40D3-B726-97BEBADB4420}|DevReportMvcDemo\\DevReportMvcDemo.csproj|solutionrelative:devreportmvcdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D11197E9-C8EB-40D3-B726-97BEBADB4420}|DevReportMvcDemo\\DevReportMvcDemo.csproj|f:\\sourcecodetest\\devreportmvcdemo\\devreportmvcdemo\\reports\\testreport.cs||{95027D70-C6B4-4736-8A48-AD3582187321}|Form",
+      "RelativeMoniker": "D:0:0:{D11197E9-C8EB-40D3-B726-97BEBADB4420}|DevReportMvcDemo\\DevReportMvcDemo.csproj|solutionrelative:devreportmvcdemo\\reports\\testreport.cs||{95027D70-C6B4-4736-8A48-AD3582187321}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D11197E9-C8EB-40D3-B726-97BEBADB4420}|DevReportMvcDemo\\DevReportMvcDemo.csproj|f:\\sourcecodetest\\devreportmvcdemo\\devreportmvcdemo\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D11197E9-C8EB-40D3-B726-97BEBADB4420}|DevReportMvcDemo\\DevReportMvcDemo.csproj|solutionrelative:devreportmvcdemo\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "F:\\SourceCodeTest\\DevReportMvcDemo\\DevReportMvcDemo\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "DevReportMvcDemo\\Controllers\\HomeController.cs",
+              "ToolTip": "F:\\SourceCodeTest\\DevReportMvcDemo\\DevReportMvcDemo\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "DevReportMvcDemo\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T03:02:11.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\SourceCodeTest\\DevReportMvcDemo\\DevReportMvcDemo\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "DevReportMvcDemo\\Views\\Home\\Index.cshtml",
+              "ToolTip": "F:\\SourceCodeTest\\DevReportMvcDemo\\DevReportMvcDemo\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "DevReportMvcDemo\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-25T02:50:28.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TestReport.cs [Design]",
+              "DocumentMoniker": "F:\\SourceCodeTest\\DevReportMvcDemo\\DevReportMvcDemo\\Reports\\TestReport.cs",
+              "RelativeDocumentMoniker": "DevReportMvcDemo\\Reports\\TestReport.cs",
+              "ToolTip": "F:\\SourceCodeTest\\DevReportMvcDemo\\DevReportMvcDemo\\Reports\\TestReport.cs [Design]",
+              "RelativeToolTip": "DevReportMvcDemo\\Reports\\TestReport.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T02:46:40.179Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "F:\\SourceCodeTest\\DevReportMvcDemo\\DevReportMvcDemo\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "DevReportMvcDemo\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "F:\\SourceCodeTest\\DevReportMvcDemo\\DevReportMvcDemo\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "DevReportMvcDemo\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-25T02:41:28.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "F:\\SourceCodeTest\\DevReportMvcDemo\\DevReportMvcDemo\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "DevReportMvcDemo\\Views\\_ViewImports.cshtml",
+              "ToolTip": "F:\\SourceCodeTest\\DevReportMvcDemo\\DevReportMvcDemo\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "DevReportMvcDemo\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-25T02:40:52.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomWebDocumentViewerController.cs",
+              "DocumentMoniker": "F:\\SourceCodeTest\\DevReportMvcDemo\\DevReportMvcDemo\\Controllers\\CustomWebDocumentViewerController.cs",
+              "RelativeDocumentMoniker": "DevReportMvcDemo\\Controllers\\CustomWebDocumentViewerController.cs",
+              "ToolTip": "F:\\SourceCodeTest\\DevReportMvcDemo\\DevReportMvcDemo\\Controllers\\CustomWebDocumentViewerController.cs",
+              "RelativeToolTip": "DevReportMvcDemo\\Controllers\\CustomWebDocumentViewerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T02:40:10.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\SourceCodeTest\\DevReportMvcDemo\\DevReportMvcDemo\\Program.cs",
+              "RelativeDocumentMoniker": "DevReportMvcDemo\\Program.cs",
+              "ToolTip": "F:\\SourceCodeTest\\DevReportMvcDemo\\DevReportMvcDemo\\Program.cs",
+              "RelativeToolTip": "DevReportMvcDemo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T02:39:33.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "libman.json",
+              "DocumentMoniker": "F:\\SourceCodeTest\\DevReportMvcDemo\\DevReportMvcDemo\\libman.json",
+              "RelativeDocumentMoniker": "DevReportMvcDemo\\libman.json",
+              "ToolTip": "F:\\SourceCodeTest\\DevReportMvcDemo\\DevReportMvcDemo\\libman.json",
+              "RelativeToolTip": "DevReportMvcDemo\\libman.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-25T02:39:14.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "bundleconfig.json",
+              "DocumentMoniker": "F:\\SourceCodeTest\\DevReportMvcDemo\\DevReportMvcDemo\\bundleconfig.json",
+              "RelativeDocumentMoniker": "DevReportMvcDemo\\bundleconfig.json",
+              "ToolTip": "F:\\SourceCodeTest\\DevReportMvcDemo\\DevReportMvcDemo\\bundleconfig.json",
+              "RelativeToolTip": "DevReportMvcDemo\\bundleconfig.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-25T02:37:08.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "package.json",
+              "DocumentMoniker": "F:\\SourceCodeTest\\DevReportMvcDemo\\DevReportMvcDemo\\package.json",
+              "RelativeDocumentMoniker": "DevReportMvcDemo\\package.json",
+              "ToolTip": "F:\\SourceCodeTest\\DevReportMvcDemo\\DevReportMvcDemo\\package.json",
+              "RelativeToolTip": "DevReportMvcDemo\\package.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-25T02:35:50.882Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
